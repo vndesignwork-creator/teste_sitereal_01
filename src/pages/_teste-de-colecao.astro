@@ -4,6 +4,8 @@ import MainLayout from '../layouts/MainLayout.astro';
 import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
 import '../styles/generated/pages/teste-de-colecao.css';
+import { pageFields, pick } from '../data/_page-fields.js';
+const f = pageFields('p_5cqy0tpfatza915n', 'pt-PT');
 import testedecolecaoEntriesData from "../data/teste-de-colecao.json";
 let testedecolecaoEntries: Record<string, any>[] = testedecolecaoEntriesData;
 testedecolecaoEntries = testedecolecaoEntries.slice().sort((a, b) => -1 * ((x, y) => typeof x === 'number' && typeof y === 'number' ? x - y : ((x) => x instanceof Date ? x.toISOString() : String(x ?? ''))(x).localeCompare(((x) => x instanceof Date ? x.toISOString() : String(x ?? ''))(y)))((a.data?.created ?? a.created), (b.data?.created ?? b.created)));
@@ -17,7 +19,7 @@ testedecolecaoEntries = testedecolecaoEntries.slice().sort((a, b) => -1 * ((x, y
   <MainLayout>
     <section class="teste-de-colecao-archive" builder-data-element="section">
       <div builder-data-element="container">
-        <h1 class="teste-de-colecao-archive__heading" builder-data-element="heading">Teste de coleção</h1>
+        <h1 class="teste-de-colecao-archive__heading" builder-data-element="heading"><Fragment set:html={f.html["rt_h2-mwm20lt1-6"]} /></h1>
         <div class="teste-de-colecao-archive__grid" builder-data-element="div">
           {testedecolecaoEntries.map((item) => (
             <article class="teste-de-colecao-archive__card" builder-data-element="div">
