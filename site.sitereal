@@ -2136,6 +2136,13 @@
           "login": "vndesignwork-creator"
         }
       ],
+      "people": [
+        {
+          "gh": 160642133,
+          "login": "nancassa",
+          "role": "editor"
+        }
+      ],
       "owners": [],
       "fanout": []
     },
